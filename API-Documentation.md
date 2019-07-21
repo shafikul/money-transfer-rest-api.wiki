@@ -266,7 +266,7 @@
   }
 }
 ```
-### 7. Det all transactions
+### 7. Get all transactions
 
 #####  URL: http://localhost:8888/api/v1/transactions/all?limit=3 
 
